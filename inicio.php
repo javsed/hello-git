@@ -1,3 +1,3 @@
 <php>
-    echo('Hola Git voy a actualizar este archivo');
+    echo('Hola Github desde remoto);
 </php>
